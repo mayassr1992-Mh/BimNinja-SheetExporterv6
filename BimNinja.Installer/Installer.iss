@@ -29,6 +29,3 @@ Name: "{group}\Uninstall"; Filename: "{uninstallexe}"
 Root: HKLM64; Subkey: "SOFTWARE\Autodesk\Revit\Addins\2024"; ValueType: string; ValueName: "BimNinjaSheetExporter"; ValueData: "{app}\BimNinja.SheetExporter.Addin.addin"; Flags: uninsdeletevalue
 Root: HKLM64; Subkey: "SOFTWARE\Autodesk\Revit\Addins\2023"; ValueType: string; ValueName: "BimNinjaSheetExporter"; ValueData: "{app}\BimNinja.SheetExporter.Addin.addin"; Flags: uninsdeletevalue
 Root: HKLM64; Subkey: "SOFTWARE\Autodesk\Revit\Addins\2022"; ValueType: string; ValueName: "BimNinjaSheetExporter"; ValueData: "{app}\BimNinja.SheetExporter.Addin.addin"; Flags: uninsdeletevalue
-
-[Run]
-Filename: "{app}\BimNinja.SheetExporter.Addin.addin"; StatusMsg: "Registering addin..."; Flags: shellexec waituntilterminated

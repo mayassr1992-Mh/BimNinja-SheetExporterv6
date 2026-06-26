@@ -32,9 +32,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="BimNinja.SheetExporter.Addin.addin">
+    <Content Include="BimNinja.SheetExporter.Addin.addin">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
+    </Content>
   </ItemGroup>
 
 </Project>
